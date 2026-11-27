@@ -13,19 +13,21 @@ This is a sample Spring Boot application demonstrating how to integrate [Spring 
 
 ## Project Configuration
 
-The application is configured to use the Ollama model `gemma4:e2b` as defined in `application.properties`:
+The application is configured to use the Ollama model `gemma4:latest` as defined in `application.properties`:
 
 ```properties
 spring.application.name=ai
+spring.ai.ollama.base-url=http://localhost:11434
 spring.ai.model.chat=ollama
-spring.ai.ollama.chat.model=gemma4:e2b
+spring.ai.ollama.chat.model=gemma4:latest
+
 ```
 
 ## How to Run
 
 1. **Start Ollama** and ensure you have pulled the required model. 
    ```bash
-   ollama run gemma4:e2b
+   ollama run gemma4
    ```
 
 2. **Run the Spring Boot application** from the project root:
